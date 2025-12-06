@@ -1,0 +1,4382 @@
+[
+  {
+    "title": "Handcrafted Ornate Kurti Outfit",
+    "mrp": 3044,
+    "discountPercent": 20,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933731/9493_x9bm1e.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.576969Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.576971Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Designer Embellished Traditional Kurti Set",
+    "mrp": 1210,
+    "discountPercent": 15,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933729/9492_ki2jg3.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.576979Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.576981Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Heritage Handwoven Boutique Kurti Set",
+    "mrp": 2435,
+    "discountPercent": 25,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933728/9488_vejbqg.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.576988Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.576989Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Graceful Textured Boutique Kurti Set",
+    "mrp": 1494,
+    "discountPercent": 5,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933728/9488_vejbqg.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.576995Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.576997Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Handcrafted Embellished Kurti Outfit",
+    "mrp": 1852,
+    "discountPercent": 10,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933728/9488_vejbqg.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577004Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577005Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Exquisite Embroidered Kurti Collection Piece",
+    "mrp": 1697,
+    "discountPercent": 25,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933728/9488_vejbqg.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577013Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577014Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Heritage Embroidered Kurti Collection Piece",
+    "mrp": 3355,
+    "discountPercent": 15,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933725/9487_ca4euo.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577025Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577027Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Classic Signature Kurti Ensemble",
+    "mrp": 1325,
+    "discountPercent": 30,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933723/9486_opz5ow.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577033Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577035Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Handcrafted Signature Kurti Collection Piece",
+    "mrp": 2173,
+    "discountPercent": 20,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933722/9485_tylcwt.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577041Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577044Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Designer Embroidered Boutique Kurti Set",
+    "mrp": 1217,
+    "discountPercent": 5,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933719/9483_mqurth.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577069Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577072Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Authentic Textured Kurti Collection Piece",
+    "mrp": 2019,
+    "discountPercent": 10,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933717/9477_noutg3.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577078Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577080Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Designer Detailed Boutique Kurti Set",
+    "mrp": 2172,
+    "discountPercent": 15,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933716/9473_lpq1zf.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577095Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577096Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Classic Crafted Traditional Kurti Set",
+    "mrp": 3097,
+    "discountPercent": 20,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933713/9467_nkqi4m.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577103Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577105Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Chic Embroidered Kurti Ensemble",
+    "mrp": 2537,
+    "discountPercent": 25,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933711/9466_az5tvq.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577110Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577112Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Designer Signature Traditional Kurti Set",
+    "mrp": 2323,
+    "discountPercent": 10,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933710/9463_sjhyv8.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577117Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577119Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Chic Styled Boutique Kurti Set",
+    "mrp": 1868,
+    "discountPercent": 5,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933705/9462_r9tfqs.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577124Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577126Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Festive Embellished Traditional Kurti Set",
+    "mrp": 3158,
+    "discountPercent": 15,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933700/9453_lknmsh.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577134Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577135Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Royal Artisanal Boutique Kurti Set",
+    "mrp": 1612,
+    "discountPercent": 20,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933698/9444_mpg6gk.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577141Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577142Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Artisan Styled Kurti Collection Piece",
+    "mrp": 3293,
+    "discountPercent": 30,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933698/9442_dh7x00.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577149Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577150Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Artisan Handwoven Kurti Collection Piece",
+    "mrp": 2026,
+    "discountPercent": 15,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933693/9438_i105lm.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577156Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577157Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Contemporary Detailed Kurti Collection Piece",
+    "mrp": 1245,
+    "discountPercent": 20,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933692/9432_tjenwr.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577163Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577165Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Authentic Ornate Boutique Kurti Set",
+    "mrp": 1258,
+    "discountPercent": 10,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933692/9426_t9ed2t.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577171Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577172Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Luxe Patterned Kurti Outfit",
+    "mrp": 1873,
+    "discountPercent": 20,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933689/9418_sflsth.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577177Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577178Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Timeless Handwoven Boutique Kurti Set",
+    "mrp": 2722,
+    "discountPercent": 15,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933687/946_rfqg7t.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577183Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577185Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Festive Signature Kurti Set",
+    "mrp": 2122,
+    "discountPercent": 5,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933685/9605_atbn2u.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577190Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577192Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Classic Embroidered Boutique Kurti Set",
+    "mrp": 1227,
+    "discountPercent": 15,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933684/9598_f85hju.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577198Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577199Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Luxe Detailed Kurti Ensemble",
+    "mrp": 3258,
+    "discountPercent": 30,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933681/9597_srdq5z.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577204Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577206Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Premium Textured Kurti Outfit",
+    "mrp": 2491,
+    "discountPercent": 20,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933679/9594_ylk3tu.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577211Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577213Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Timeless Embroidered Boutique Kurti Set",
+    "mrp": 1674,
+    "discountPercent": 15,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933678/9590_h71aod.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577221Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577222Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Classic Textured Kurti Outfit",
+    "mrp": 1891,
+    "discountPercent": 25,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933673/9582_ov6fpq.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577228Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577229Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Heritage Signature Kurti Outfit",
+    "mrp": 2760,
+    "discountPercent": 20,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933672/9575_qjcgul.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577234Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577236Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Handcrafted Styled Traditional Kurti Set",
+    "mrp": 1584,
+    "discountPercent": 10,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933667/9565_xi5tt4.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577244Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577246Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Timeless Artisanal Kurti Set",
+    "mrp": 2199,
+    "discountPercent": 15,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933667/9561_qquuol.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577251Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577253Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Artisan Detailed Kurti Collection Piece",
+    "mrp": 2002,
+    "discountPercent": 25,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933666/9559_ijxoxb.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577258Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577260Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Authentic Embroidered Kurti Ensemble",
+    "mrp": 2572,
+    "discountPercent": 15,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933661/9556_qsek1e.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577265Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577266Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Authentic Embellished Kurti Set",
+    "mrp": 2680,
+    "discountPercent": 10,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933661/9554_my6em9.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577272Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577273Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Elegant Artisanal Kurti Set",
+    "mrp": 3425,
+    "discountPercent": 10,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933660/9553_huflmr.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577278Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577280Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Premium Artisanal Ethnic Kurti Set",
+    "mrp": 2645,
+    "discountPercent": 20,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933657/9546_xbl7gn.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577286Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577288Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Royal Crafted Kurti Collection Piece",
+    "mrp": 1571,
+    "discountPercent": 10,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933655/9545_wggteb.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577293Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577294Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Elegant Styled Kurti Outfit",
+    "mrp": 1289,
+    "discountPercent": 25,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933654/9539_cgdpf4.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.577299Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.577301Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Elegant Patterned Kurti Outfit",
+    "mrp": 2434,
+    "discountPercent": 25,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933651/9538_gusgil.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578351Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578364Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Heritage Handwoven Ethnic Kurti Set",
+    "mrp": 1489,
+    "discountPercent": 30,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933650/9536_zcpejr.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578380Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578383Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Artisan Tailored Kurti Set",
+    "mrp": 2117,
+    "discountPercent": 15,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933647/9534_q3mnrs.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578392Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578394Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Festive Textured Ethnic Kurti Set",
+    "mrp": 2564,
+    "discountPercent": 10,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933646/9530_hkdjw9.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578400Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578402Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Heritage Tailored Ethnic Kurti Set",
+    "mrp": 3104,
+    "discountPercent": 10,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933645/9526_vnmqot.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578407Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578409Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Royal Crafted Kurti Outfit",
+    "mrp": 2204,
+    "discountPercent": 20,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933642/9519_z5qicr.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578414Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578416Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Exquisite Detailed Ethnic Kurti Set",
+    "mrp": 2244,
+    "discountPercent": 25,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933641/9518_hodrvx.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578433Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578434Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Handcrafted Detailed Traditional Kurti Set",
+    "mrp": 2924,
+    "discountPercent": 15,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933640/9516_zuo1mi.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578442Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578444Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Handcrafted Artisanal Kurti Outfit",
+    "mrp": 3027,
+    "discountPercent": 5,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933637/9515_ugya4j.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578449Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578452Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Artisan Detailed Kurti Collection Piece",
+    "mrp": 3235,
+    "discountPercent": 10,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933636/9511_q2ioac.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578458Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578459Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Timeless Tailored Kurti Collection Piece",
+    "mrp": 1383,
+    "discountPercent": 10,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933633/9498_axzaq2.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578465Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578467Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Classic Tailored Traditional Kurti Set",
+    "mrp": 2246,
+    "discountPercent": 30,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933632/9494_jws9rx.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578472Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578474Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Classic Styled Kurti Collection Piece",
+    "mrp": 3200,
+    "discountPercent": 20,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933631/958_sirrmh.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578480Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578481Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Designer Styled Boutique Kurti Set",
+    "mrp": 2976,
+    "discountPercent": 15,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933628/956_on8tmx.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578486Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578492Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Premium Textured Kurti Ensemble",
+    "mrp": 3378,
+    "discountPercent": 5,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933626/952_jxszlo.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578497Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578498Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Artisan Tailored Kurti Collection Piece",
+    "mrp": 1252,
+    "discountPercent": 15,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933625/9664_irur2l.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578503Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578505Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Timeless Signature Ethnic Kurti Set",
+    "mrp": 1838,
+    "discountPercent": 15,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933622/9663_qplfeq.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578510Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578512Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Premium Textured Kurti Ensemble",
+    "mrp": 1979,
+    "discountPercent": 5,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933621/9659_sdy761.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578517Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578520Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Authentic Handwoven Ethnic Kurti Set",
+    "mrp": 1493,
+    "discountPercent": 20,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933620/9651_xcpv7b.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578525Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578527Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Contemporary Handwoven Kurti Ensemble",
+    "mrp": 3266,
+    "discountPercent": 25,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933617/9649_fmcfwy.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578532Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578533Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Chic Textured Ethnic Kurti Set",
+    "mrp": 2353,
+    "discountPercent": 20,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933616/9648_vuvsyp.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578538Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578539Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Classic Tailored Kurti Set",
+    "mrp": 2556,
+    "discountPercent": 15,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933615/9645_qumbux.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578544Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578546Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Artisan Textured Kurti Ensemble",
+    "mrp": 1368,
+    "discountPercent": 15,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933611/9626_eld7cr.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578551Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578553Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Contemporary Handwoven Kurti Outfit",
+    "mrp": 1763,
+    "discountPercent": 25,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933610/9621_dl3nwx.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578558Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578559Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Handcrafted Styled Ethnic Kurti Set",
+    "mrp": 1338,
+    "discountPercent": 15,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933610/9620_qt32yc.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578566Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578579Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Luxe Embellished Ethnic Kurti Set",
+    "mrp": 3327,
+    "discountPercent": 10,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933607/9616_woli99.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578591Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578594Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Premium Tailored Ethnic Kurti Set",
+    "mrp": 2312,
+    "discountPercent": 5,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933605/9612_p58aoy.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578603Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578605Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Heritage Embellished Kurti Ensemble",
+    "mrp": 3082,
+    "discountPercent": 5,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933605/966_jmcoue.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578612Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578613Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Heritage Signature Kurti Set",
+    "mrp": 1447,
+    "discountPercent": 10,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933600/963_pffzns.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578619Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578621Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Festive Textured Kurti Collection Piece",
+    "mrp": 1594,
+    "discountPercent": 5,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933598/962_pjdgoh.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578626Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578628Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Chic Crafted Kurti Set",
+    "mrp": 2311,
+    "discountPercent": 10,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933596/9729_iq7lul.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578633Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578634Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Contemporary Signature Boutique Kurti Set",
+    "mrp": 2464,
+    "discountPercent": 5,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933595/9719_xlquqg.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578639Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578640Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Artisan Handwoven Kurti Ensemble",
+    "mrp": 2112,
+    "discountPercent": 30,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933592/9717_qwgpfy.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578645Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578647Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Graceful Crafted Ethnic Kurti Set",
+    "mrp": 2380,
+    "discountPercent": 25,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933591/9705_iuuh5x.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578652Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578654Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Heritage Detailed Kurti Collection Piece",
+    "mrp": 2645,
+    "discountPercent": 30,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933576/9704_q7c08r.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578659Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578660Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Festive Tailored Kurti Outfit",
+    "mrp": 2477,
+    "discountPercent": 20,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933574/9702_ney7es.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578669Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578670Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Authentic Patterned Kurti Set",
+    "mrp": 2522,
+    "discountPercent": 10,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933573/9700_bfitdk.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578676Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578678Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Royal Signature Kurti Outfit",
+    "mrp": 2055,
+    "discountPercent": 30,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933572/9693_fnxvq1.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578683Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578685Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Chic Embellished Kurti Ensemble",
+    "mrp": 1658,
+    "discountPercent": 5,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933569/9691_mlm0i0.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578690Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578691Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Graceful Embroidered Kurti Set",
+    "mrp": 3248,
+    "discountPercent": 5,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933569/9687_jkuqd6.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578697Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578698Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Classic Handwoven Ethnic Kurti Set",
+    "mrp": 1332,
+    "discountPercent": 30,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933565/9685_hopsaa.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578703Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578705Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Classic Ornate Kurti Collection Piece",
+    "mrp": 3148,
+    "discountPercent": 15,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933564/9684_xx6xxd.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578711Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578712Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Designer Embroidered Traditional Kurti Set",
+    "mrp": 2889,
+    "discountPercent": 10,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933564/9684_xx6xxd.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578721Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578724Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Luxe Signature Kurti Collection Piece",
+    "mrp": 1606,
+    "discountPercent": 25,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933559/9677_gxh6yv.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578736Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578739Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Timeless Crafted Kurti Outfit",
+    "mrp": 2387,
+    "discountPercent": 5,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933557/971_tiswd7.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578749Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578751Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Designer Embellished Ethnic Kurti Set",
+    "mrp": 2196,
+    "discountPercent": 5,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933557/971_tiswd7.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578762Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578765Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Artisan Handwoven Kurti Collection Piece",
+    "mrp": 2645,
+    "discountPercent": 5,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933552/969_l6xgk6.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578773Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578775Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Classic Patterned Boutique Kurti Set",
+    "mrp": 1380,
+    "discountPercent": 20,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933551/9844_styanh.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578781Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578784Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Heritage Textured Ethnic Kurti Set",
+    "mrp": 2628,
+    "discountPercent": 30,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933551/9840_bjochl.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578793Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578796Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Handcrafted Ornate Boutique Kurti Set",
+    "mrp": 3275,
+    "discountPercent": 10,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933534/9836_anfikg.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578805Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578808Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Royal Embroidered Ethnic Kurti Set",
+    "mrp": 1654,
+    "discountPercent": 5,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933530/9828_z2m8vf.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578813Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578814Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Artisan Textured Kurti Ensemble",
+    "mrp": 1904,
+    "discountPercent": 20,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933529/9825_m586o4.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578820Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578823Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Luxe Artisanal Ethnic Kurti Set",
+    "mrp": 3314,
+    "discountPercent": 5,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933519/9823_wcbx7v.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578832Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578834Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Handcrafted Handwoven Boutique Kurti Set",
+    "mrp": 3395,
+    "discountPercent": 10,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933514/9822_k2diwk.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578843Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578850Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Authentic Ornate Boutique Kurti Set",
+    "mrp": 3485,
+    "discountPercent": 10,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933513/9821_dnin96.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578856Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578858Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Contemporary Signature Traditional Kurti Set",
+    "mrp": 3169,
+    "discountPercent": 25,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933509/9818_qfpnmq.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578863Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578864Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Premium Patterned Traditional Kurti Set",
+    "mrp": 3437,
+    "discountPercent": 10,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933506/9817_c6w8m1.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578869Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578872Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Elegant Textured Kurti Ensemble",
+    "mrp": 3423,
+    "discountPercent": 15,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933505/9816_r8ljiv.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578883Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578884Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Exquisite Crafted Kurti Set",
+    "mrp": 2510,
+    "discountPercent": 20,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933502/9815_vc8bal.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578889Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578890Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Heritage Styled Kurti Set",
+    "mrp": 1665,
+    "discountPercent": 20,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933501/9812_llt6uw.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578896Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578897Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Chic Embellished Kurti Collection Piece",
+    "mrp": 3306,
+    "discountPercent": 10,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933498/9808_uc7vku.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578903Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578904Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Exquisite Embellished Boutique Kurti Set",
+    "mrp": 2294,
+    "discountPercent": 25,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933496/9807_mabmn9.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578914Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578916Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Graceful Crafted Kurti Ensemble",
+    "mrp": 2364,
+    "discountPercent": 15,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933495/9805_tdjmtb.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578925Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578928Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Artisan Styled Kurti Ensemble",
+    "mrp": 2383,
+    "discountPercent": 20,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933490/9804_dqkbzt.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578937Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578939Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Timeless Ornate Kurti Ensemble",
+    "mrp": 1278,
+    "discountPercent": 25,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933490/9796_p9glx9.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578948Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578957Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Contemporary Textured Kurti Outfit",
+    "mrp": 1421,
+    "discountPercent": 25,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933489/9795_exg9e4.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578962Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578964Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Heritage Embroidered Kurti Collection Piece",
+    "mrp": 1632,
+    "discountPercent": 10,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933485/9788_ixfjfp.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578968Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578970Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Handcrafted Embellished Kurti Ensemble",
+    "mrp": 1639,
+    "discountPercent": 10,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933484/9781_f1quvm.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578975Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578976Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Exquisite Styled Kurti Set",
+    "mrp": 2777,
+    "discountPercent": 30,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933483/9780_tjexfl.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578982Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578983Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Handcrafted Styled Traditional Kurti Set",
+    "mrp": 2578,
+    "discountPercent": 20,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933480/9772_lhhxxk.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578989Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578990Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Luxe Tailored Ethnic Kurti Set",
+    "mrp": 2479,
+    "discountPercent": 25,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933478/9766_kyv4ku.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.578995Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.578996Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Authentic Detailed Kurti Set",
+    "mrp": 3032,
+    "discountPercent": 25,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933477/9764_shx7jf.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579002Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579004Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Heritage Tailored Kurti Collection Piece",
+    "mrp": 3190,
+    "discountPercent": 15,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933474/9758_v0p8jj.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579009Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579011Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Heritage Patterned Traditional Kurti Set",
+    "mrp": 2042,
+    "discountPercent": 15,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933472/9755_rtx9n3.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579016Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579018Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Festive Embellished Traditional Kurti Set",
+    "mrp": 2114,
+    "discountPercent": 30,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933470/9754_m8ceg7.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579023Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579024Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Artisan Patterned Kurti Collection Piece",
+    "mrp": 1855,
+    "discountPercent": 25,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933467/9751_w083of.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579031Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579033Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Premium Embroidered Boutique Kurti Set",
+    "mrp": 2407,
+    "discountPercent": 20,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933467/9741_ugndfy.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579042Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579045Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Elegant Handwoven Kurti Ensemble",
+    "mrp": 1717,
+    "discountPercent": 30,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933463/9737_lzgyhd.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579055Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579057Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Luxe Ornate Kurti Ensemble",
+    "mrp": 2800,
+    "discountPercent": 20,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933461/9734_fm5doa.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579064Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579065Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Royal Artisanal Ethnic Kurti Set",
+    "mrp": 2459,
+    "discountPercent": 20,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933461/985_nujcaq.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579070Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579072Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Premium Embroidered Kurti Collection Piece",
+    "mrp": 1547,
+    "discountPercent": 30,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933458/983_tvgwvu.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579081Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579083Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Handcrafted Tailored Boutique Kurti Set",
+    "mrp": 1345,
+    "discountPercent": 5,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933456/981_psttsp.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579089Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579093Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Designer Artisanal Kurti Ensemble",
+    "mrp": 2837,
+    "discountPercent": 25,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933455/979_nnqzhk.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579098Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579099Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Timeless Detailed Boutique Kurti Set",
+    "mrp": 1352,
+    "discountPercent": 15,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933452/9919_w2lj7h.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579104Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579105Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Chic Detailed Traditional Kurti Set",
+    "mrp": 1655,
+    "discountPercent": 10,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933451/9918_b0lzaj.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579113Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579115Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Elegant Tailored Kurti Ensemble",
+    "mrp": 3279,
+    "discountPercent": 10,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933452/9919_w2lj7h.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579121Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579122Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Designer Artisanal Traditional Kurti Set",
+    "mrp": 2062,
+    "discountPercent": 30,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933451/9918_b0lzaj.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579127Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579129Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Timeless Artisanal Traditional Kurti Set",
+    "mrp": 3343,
+    "discountPercent": 30,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933450/9914_qphw9w.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579134Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579136Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Festive Handwoven Kurti Outfit",
+    "mrp": 2858,
+    "discountPercent": 30,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933446/9912_wzgvr6.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579141Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579144Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Festive Embellished Ethnic Kurti Set",
+    "mrp": 1936,
+    "discountPercent": 25,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933446/9906_eicnnp.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579149Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579150Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Classic Tailored Traditional Kurti Set",
+    "mrp": 2658,
+    "discountPercent": 20,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933445/9899_we0aen.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579155Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579157Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Classic Signature Kurti Set",
+    "mrp": 1550,
+    "discountPercent": 5,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933441/9897_escaqz.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579310Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579320Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Artisan Detailed Kurti Ensemble",
+    "mrp": 1363,
+    "discountPercent": 5,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933440/9892_ylmq17.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579341Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579343Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Contemporary Patterned Kurti Set",
+    "mrp": 2062,
+    "discountPercent": 25,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933439/9874_advv5w.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579350Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579351Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Authentic Detailed Kurti Outfit",
+    "mrp": 2104,
+    "discountPercent": 5,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933439/9870_cpe0xn.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579357Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579358Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Heritage Textured Ethnic Kurti Set",
+    "mrp": 1483,
+    "discountPercent": 20,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764933439/9872_xdp9jj.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579364Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579366Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Elegant Patterned Kurti Collection Piece",
+    "mrp": 2327,
+    "discountPercent": 10,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764932870/9966_myifnp.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579373Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579376Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Luxe Tailored Traditional Kurti Set",
+    "mrp": 1652,
+    "discountPercent": 20,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Leggings"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764932869/9961_nlqboz.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579381Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579382Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Artisan Signature Ethnic Kurti Set",
+    "mrp": 2599,
+    "discountPercent": 30,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764932867/9960_gcjo8l.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579391Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579393Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Designer Detailed Kurti Outfit",
+    "mrp": 2846,
+    "discountPercent": 15,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764932866/9948_eqtu2n.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579398Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579400Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Festive Embellished Kurti Ensemble",
+    "mrp": 2181,
+    "discountPercent": 30,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764932865/9946_btrxmf.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579409Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579410Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Designer Styled Ethnic Kurti Set",
+    "mrp": 2574,
+    "discountPercent": 20,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti Only"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764932864/9943_xiyy2e.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579415Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579417Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Luxe Artisanal Traditional Kurti Set",
+    "mrp": 1483,
+    "discountPercent": 15,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764932861/9931_hlqm0t.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579425Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579427Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Premium Detailed Traditional Kurti Set",
+    "mrp": 2441,
+    "discountPercent": 10,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764932857/999_htrhqd.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579434Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579435Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Graceful Tailored Kurti Ensemble",
+    "mrp": 2093,
+    "discountPercent": 15,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Palazzo"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764932857/998_cfprll.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579441Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579443Z"
+    },
+    "__v": 0
+  },
+  {
+    "title": "Premium Handwoven Kurti Outfit",
+    "mrp": 1298,
+    "discountPercent": 30,
+    "description": "A premium-quality kurti set crafted with fine detailing, offering exceptional comfort and a stylish ethnic look suitable for festive events, office wear, and daily outings.",
+    "category": "Kurtis",
+    "categoryId": {
+      "$oid": "6901dcefa3a977d0080c3828"
+    },
+    "product_info": {
+      "brand": "Swadhyaya Designs",
+      "manufacturer": "Ethnic Elegance",
+      "KurtiLength": "Calf-length",
+      "KurtiMaterial": "Cotton Blend",
+      "KurtiColor": "NA",
+      "SleeveLength": "3/4 Sleeves",
+      "NeckType": "Round Neck",
+      "IncludedComponents": "1 Kurti, 1 Pant, 1 Dupatta"
+    },
+    "images": {
+      "image1": "https://res.cloudinary.com/dvkxgrcbv/image/upload/v1764932856/996_l7uhdm.jpg"
+    },
+    "createdAt": {
+      "$date": "2025-12-06T06:37:50.579449Z"
+    },
+    "updatedAt": {
+      "$date": "2025-12-06T06:37:50.579451Z"
+    },
+    "__v": 0
+  }
+]
